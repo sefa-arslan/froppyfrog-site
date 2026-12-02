@@ -1,0 +1,20 @@
+# Froppy Frog
+
+> Froppy Frog is a free-to-download casual jumping game by ODA for iPhone and iPad (iOS 18 or later). You pull and release with one finger to hop across sinking lily pads, catch flies, collect fireflies and earn titles. It has ads and optional in-app purchases. App Store ID 6817477024. Last verified: 2026-12-02.
+
+## Key pages
+
+- [Game facts (ai-info)](https://froppyfrog.oda.so/ai-info/): verified facts, price model, privacy summary, limitations and official links
+- [Home](https://froppyfrog.oda.so/): the game, its story and the App Store link
+- [Support](https://froppyfrog.oda.so/support/): purchases, iCloud progress, offline play, ads, notifications and contact
+- [Privacy Policy](https://froppyfrog.oda.so/privacy/): data the game uses, analytics, ads and your choices
+
+## Official listing
+
+- [App Store](https://apps.apple.com/app/id6817477024): Froppy Frog for iPhone and iPad
+
+## Notes
+
+- Only for iPhone and iPad; there is no Android or web version.
+- Core gameplay works offline; purchases, Game Center and rewarded-ad bonuses need an internet connection.
+- Contact: froppy@oda.so

@@ -36,6 +36,10 @@ img { display: block; max-width: 100%; height: auto; }
 a { color: #24694e; font-weight: 700; overflow-wrap: anywhere; }
 a:hover { color: var(--ink); }
 h1, h2, h3, p { margin-top: 0; }
+h1, h2, h3 { text-wrap: balance; }
+p { text-wrap: pretty; }
+.nowrap { white-space: nowrap; }
+.h-sentence { display: block; }
 h1 { font-size: 2rem; line-height: 1.2; margin-bottom: 8px; }
 h2 { font-size: 1.3rem; margin: 40px 0 8px; }
 .muted, small { color: var(--muted); }
@@ -273,6 +277,8 @@ blockquote footer span { display: block; max-width: 42ch; }
 .utility-paper { max-width: 900px; margin-inline: auto; padding: clamp(24px, 5vw, 64px); }
 .utility-title { padding-bottom: 34px; border-bottom: 2px solid rgba(23, 59, 52, .18); }
 .utility-title h1 { margin: 0 0 16px; font-family: var(--display-font); font-size: clamp(2.6rem, 7vw, 4rem); font-weight: 400; line-height: 1.05; }
+/* Phones: short display titles ("About Froppy Frog") stay on one line instead of orphaning a word. */
+@media (max-width: 480px) { .utility-title h1 { font-size: 8.2vw; } }
 .utility-title > p:last-child { margin-bottom: 0; }
 .utility-section { padding-block: 30px 8px; }
 .utility-section + .utility-section { border-top: 2px solid rgba(23, 59, 52, .14); }

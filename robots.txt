@@ -2,3 +2,12 @@ User-agent: *
 Allow: /
 
 Sitemap: https://froppyfrog.oda.so/sitemap.xml
+
+# Unlisted social-media staging path (not for search). Meta fetchers stay allowed so Instagram can pull Reels files.
+User-agent: facebookexternalhit
+User-agent: meta-externalagent
+User-agent: Facebot
+Allow: /media/
+
+User-agent: *
+Disallow: /media/
